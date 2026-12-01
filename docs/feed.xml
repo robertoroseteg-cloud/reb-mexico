@@ -8,6 +8,22 @@
     <itunes:author>Pipeline automatico</itunes:author>
 
     <item>
+      <title>Al César lo que es del César</title>
+      <description>Rebelión · México — https://rebelion.org/al-cesar-lo-que-es-del-cesar/</description>
+      <link>https://rebelion.org/al-cesar-lo-que-es-del-cesar/</link>
+      <guid isPermaLink="false">6f2d324542858bd4</guid>
+      <pubDate>Tue, 01 Dec 2026 00:43:34 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/reb-mexico/episodios/6f2d324542858bd4.mp3" length="1253808" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>El controversial rectorado de Yarabí Ávila en la Universidad Michoacana</title>
+      <description>Rebelión · México — https://rebelion.org/el-controversial-rectorado-de-yarabi-avila-en-la-universidad-michoacana/</description>
+      <link>https://rebelion.org/el-controversial-rectorado-de-yarabi-avila-en-la-universidad-michoacana/</link>
+      <guid isPermaLink="false">b9b6afbde7e25b0e</guid>
+      <pubDate>Tue, 01 Dec 2026 00:43:16 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/reb-mexico/episodios/b9b6afbde7e25b0e.mp3" length="5456304" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>Marcos, otro mundo es posible</title>
       <description>Rebelión · México — https://rebelion.org/marcos-otro-mundo-es-posible/</description>
       <link>https://rebelion.org/marcos-otro-mundo-es-posible/</link>
@@ -310,22 +326,6 @@
       <guid isPermaLink="false">d95fb87888803711</guid>
       <pubDate>Mon, 27 Jul 2026 18:00:03 GMT</pubDate>
       <enclosure url="https://robertoroseteg-cloud.github.io/reb-mexico/episodios/d95fb87888803711.mp3" length="5030640" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>La DEA, metida en el narcotráfico</title>
-      <description>México – Rebelion — https://rebelion.org/la-dea-metida-en-el-narcotrafico/</description>
-      <link>https://rebelion.org/la-dea-metida-en-el-narcotrafico/</link>
-      <guid isPermaLink="false">f030fe649a550e8a</guid>
-      <pubDate>Sat, 18 Jul 2026 15:32:39 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/reb-mexico/episodios/f030fe649a550e8a.mp3" length="1749456" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Carta internacional sobre el uso de tecnología israelí para reprimir en Puebla</title>
-      <description>México – Rebelion — https://rebelion.org/carta-internacional-sobre-el-uso-de-tecnologia-isreaeli-para-reprimir-en-puebla/</description>
-      <link>https://rebelion.org/carta-internacional-sobre-el-uso-de-tecnologia-isreaeli-para-reprimir-en-puebla/</link>
-      <guid isPermaLink="false">59ed534f3305da9d</guid>
-      <pubDate>Fri, 17 Jul 2026 16:38:30 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/reb-mexico/episodios/59ed534f3305da9d.mp3" length="5837472" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
