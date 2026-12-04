@@ -8,6 +8,14 @@
     <itunes:author>Pipeline automatico</itunes:author>
 
     <item>
+      <title>IA y redes sociales: Diagnóstico de la UNESCO sobre México</title>
+      <description>Rebelión · México — https://rebelion.org/ia-y-redes-sociales-diagnostico-de-la-unesco-sobre-mexico/</description>
+      <link>https://rebelion.org/ia-y-redes-sociales-diagnostico-de-la-unesco-sobre-mexico/</link>
+      <guid isPermaLink="false">331093a6ee69ca6b</guid>
+      <pubDate>Fri, 04 Dec 2026 20:07:51 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/reb-mexico/episodios/331093a6ee69ca6b.mp3" length="4577184" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>Al César lo que es del César</title>
       <description>Rebelión · México — https://rebelion.org/al-cesar-lo-que-es-del-cesar/</description>
       <link>https://rebelion.org/al-cesar-lo-que-es-del-cesar/</link>
@@ -318,14 +326,6 @@
       <guid isPermaLink="false">08309a957d93f0dd</guid>
       <pubDate>Wed, 29 Jul 2026 16:52:05 GMT</pubDate>
       <enclosure url="https://robertoroseteg-cloud.github.io/reb-mexico/episodios/08309a957d93f0dd.mp3" length="1537200" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Nubes negras sobre el cielo de México</title>
-      <description>México – Rebelion — https://rebelion.org/nubes-negras-sobre-el-cielo-de-mexico/</description>
-      <link>https://rebelion.org/nubes-negras-sobre-el-cielo-de-mexico/</link>
-      <guid isPermaLink="false">d95fb87888803711</guid>
-      <pubDate>Mon, 27 Jul 2026 18:00:03 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/reb-mexico/episodios/d95fb87888803711.mp3" length="5030640" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
