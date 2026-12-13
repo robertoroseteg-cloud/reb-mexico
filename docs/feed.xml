@@ -8,6 +8,14 @@
     <itunes:author>Pipeline automatico</itunes:author>
 
     <item>
+      <title>Estados Unidos, anfitrión pendenciero</title>
+      <description>Rebelión · México — https://rebelion.org/estados-unidos-anfitrion-pendenciero/</description>
+      <link>https://rebelion.org/estados-unidos-anfitrion-pendenciero/</link>
+      <guid isPermaLink="false">cd966e50e9457829</guid>
+      <pubDate>Sun, 13 Dec 2026 03:35:00 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/reb-mexico/episodios/cd966e50e9457829.mp3" length="1520784" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>Un aniversario luctuoso en México, ¿servirá en Ecuador?</title>
       <description>Rebelión · México — https://rebelion.org/un-aniversario-luctuoso-en-mexico-servira-en-ecuador/</description>
       <link>https://rebelion.org/un-aniversario-luctuoso-en-mexico-servira-en-ecuador/</link>
@@ -318,14 +326,6 @@
       <guid isPermaLink="false">7a39ca397c1b8ca4</guid>
       <pubDate>Wed, 12 Aug 2026 12:47:00 GMT</pubDate>
       <enclosure url="https://robertoroseteg-cloud.github.io/reb-mexico/episodios/7a39ca397c1b8ca4.mp3" length="4296672" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>El T-MEC y el cierre de empresas en México</title>
-      <description>México – Rebelion — https://rebelion.org/el-t-mec-y-el-cierre-de-empresas-en-mexico/</description>
-      <link>https://rebelion.org/el-t-mec-y-el-cierre-de-empresas-en-mexico/</link>
-      <guid isPermaLink="false">844a402bf2c8986e</guid>
-      <pubDate>Tue, 11 Aug 2026 12:44:38 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/reb-mexico/episodios/844a402bf2c8986e.mp3" length="3395376" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
