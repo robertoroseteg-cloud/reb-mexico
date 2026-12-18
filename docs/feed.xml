@@ -8,6 +8,22 @@
     <itunes:author>Pipeline automatico</itunes:author>
 
     <item>
+      <title>Gilberto Giménez, in memoriam</title>
+      <description>Rebelión · México — https://rebelion.org/gilberto-gimenez-in-memoriam/</description>
+      <link>https://rebelion.org/gilberto-gimenez-in-memoriam/</link>
+      <guid isPermaLink="false">20dd29d0c61cc546</guid>
+      <pubDate>Fri, 18 Dec 2026 17:10:11 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/reb-mexico/episodios/20dd29d0c61cc546.mp3" length="3590352" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>Falta voluntad política contra el sicariato informativo</title>
+      <description>Rebelión · México — https://rebelion.org/falta-voluntad-politica-contra-el-sicariato-informativo/</description>
+      <link>https://rebelion.org/falta-voluntad-politica-contra-el-sicariato-informativo/</link>
+      <guid isPermaLink="false">73e6028a2ad97afa</guid>
+      <pubDate>Fri, 18 Dec 2026 17:09:09 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/reb-mexico/episodios/73e6028a2ad97afa.mp3" length="5021568" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>Travesía por la vida</title>
       <description>Rebelión · México — https://rebelion.org/travesia-por-la-vida/</description>
       <link>https://rebelion.org/travesia-por-la-vida/</link>
@@ -310,22 +326,6 @@
       <guid isPermaLink="false">5aa01e1babead6f2</guid>
       <pubDate>Sat, 15 Aug 2026 12:19:47 GMT</pubDate>
       <enclosure url="https://robertoroseteg-cloud.github.io/reb-mexico/episodios/5aa01e1babead6f2.mp3" length="5516928" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>El imperialismo en plena contienda electoral en México</title>
-      <description>México – Rebelion — https://rebelion.org/el-imperialismo-en-plena-contienda-electoral-en-mexico/</description>
-      <link>https://rebelion.org/el-imperialismo-en-plena-contienda-electoral-en-mexico/</link>
-      <guid isPermaLink="false">933784ceebdbbee7</guid>
-      <pubDate>Fri, 14 Aug 2026 12:43:05 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/reb-mexico/episodios/933784ceebdbbee7.mp3" length="1902528" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Guerra cognitiva contra la Constitución Política de México</title>
-      <description>México – Rebelion — https://rebelion.org/guerra-cognitiva-contra-la-constitucion-politica-de-mexico/</description>
-      <link>https://rebelion.org/guerra-cognitiva-contra-la-constitucion-politica-de-mexico/</link>
-      <guid isPermaLink="false">efd1bfd86f22e43b</guid>
-      <pubDate>Thu, 13 Aug 2026 12:47:39 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/reb-mexico/episodios/efd1bfd86f22e43b.mp3" length="3130992" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
