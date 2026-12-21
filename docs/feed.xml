@@ -8,6 +8,14 @@
     <itunes:author>Pipeline automatico</itunes:author>
 
     <item>
+      <title>La dignidad contra la infamia</title>
+      <description>Rebelión · México — https://rebelion.org/la-dignidad-contra-la-infamia/</description>
+      <link>https://rebelion.org/la-dignidad-contra-la-infamia/</link>
+      <guid isPermaLink="false">2396602350c64537</guid>
+      <pubDate>Mon, 21 Dec 2026 20:38:42 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/reb-mexico/episodios/2396602350c64537.mp3" length="7640352" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>Estudiantes y profesores de la Facultad de Economía exigimos el rompimiento inmediato de relaciones de México con el ente de Israel</title>
       <description>Rebelión · México — https://rebelion.org/estudiantes-y-profesores-de-la-facultad-de-economia-exigimos-el-rompimiento-inmediato-de-relaciones-de-mexico-con-el-ente-de-israel/</description>
       <link>https://rebelion.org/estudiantes-y-profesores-de-la-facultad-de-economia-exigimos-el-rompimiento-inmediato-de-relaciones-de-mexico-con-el-ente-de-israel/</link>
@@ -318,14 +326,6 @@
       <guid isPermaLink="false">c25bd3d0685ce043</guid>
       <pubDate>Fri, 21 Aug 2026 12:27:43 GMT</pubDate>
       <enclosure url="https://robertoroseteg-cloud.github.io/reb-mexico/episodios/c25bd3d0685ce043.mp3" length="2827008" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>La 4T amenazada por EEUU: ¿qué opciones tiene?</title>
-      <description>México – Rebelion — https://rebelion.org/la-4t-amenazada-por-eeuu-que-opciones-tiene/</description>
-      <link>https://rebelion.org/la-4t-amenazada-por-eeuu-que-opciones-tiene/</link>
-      <guid isPermaLink="false">9ac0531330b6f44f</guid>
-      <pubDate>Thu, 20 Aug 2026 12:28:00 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/reb-mexico/episodios/9ac0531330b6f44f.mp3" length="1638144" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
