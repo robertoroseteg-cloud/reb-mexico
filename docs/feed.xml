@@ -8,6 +8,22 @@
     <itunes:author>Pipeline automatico</itunes:author>
 
     <item>
+      <title>Partiendo hacia una organización horizontal</title>
+      <description>Rebelión · México — https://rebelion.org/partiendo-hacia-una-organizacion-horizontal/</description>
+      <link>https://rebelion.org/partiendo-hacia-una-organizacion-horizontal/</link>
+      <guid isPermaLink="false">7e68b6311d4fbca1</guid>
+      <pubDate>Sat, 26 Dec 2026 17:11:26 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/reb-mexico/episodios/7e68b6311d4fbca1.mp3" length="2787840" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>A 20 años de guerra contra las subalternidades</title>
+      <description>Rebelión · México — https://rebelion.org/a-20-anos-de-guerra-contra-las-subalternidades/</description>
+      <link>https://rebelion.org/a-20-anos-de-guerra-contra-las-subalternidades/</link>
+      <guid isPermaLink="false">e4b496f9383b4f9f</guid>
+      <pubDate>Sat, 26 Dec 2026 17:10:13 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/reb-mexico/episodios/e4b496f9383b4f9f.mp3" length="3239424" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>La dignidad contra la infamia</title>
       <description>Rebelión · México — https://rebelion.org/la-dignidad-contra-la-infamia/</description>
       <link>https://rebelion.org/la-dignidad-contra-la-infamia/</link>
@@ -310,22 +326,6 @@
       <guid isPermaLink="false">b078a9fe3dbb6bf7</guid>
       <pubDate>Wed, 26 Aug 2026 12:32:54 GMT</pubDate>
       <enclosure url="https://robertoroseteg-cloud.github.io/reb-mexico/episodios/b078a9fe3dbb6bf7.mp3" length="5197536" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Lo de la visa me da risa</title>
-      <description>México – Rebelion — https://rebelion.org/lo-de-la-visa-me-da-risa/</description>
-      <link>https://rebelion.org/lo-de-la-visa-me-da-risa/</link>
-      <guid isPermaLink="false">1adb015c3c0eef61</guid>
-      <pubDate>Sat, 22 Aug 2026 12:21:11 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/reb-mexico/episodios/1adb015c3c0eef61.mp3" length="4242096" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>El progresismo: la inmersión capitalista en la trama comunitaria</title>
-      <description>México – Rebelion — https://rebelion.org/el-progresismo-la-inmersion-capitalista-en-la-trama-comunitaria/</description>
-      <link>https://rebelion.org/el-progresismo-la-inmersion-capitalista-en-la-trama-comunitaria/</link>
-      <guid isPermaLink="false">c25bd3d0685ce043</guid>
-      <pubDate>Fri, 21 Aug 2026 12:27:43 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/reb-mexico/episodios/c25bd3d0685ce043.mp3" length="2827008" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
